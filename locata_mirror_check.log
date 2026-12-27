@@ -1,0 +1,25 @@
+sources ['loudspeaker1', 'loudspeaker2', 'loudspeaker3'] az/el [[57.4, 0.8], [40.8, 3.0], [96.2, -0.8]]
+aperture along n D=0.0780 m; ramp span 2|h|kD at 2.75 kHz = 1.505 rad
+plane n=[-0.006 -0.207 -0.978] h=-0.1916; mirror az/el [[54.9, -21.2], [37.3, -18.8], [96.9, -22.9]] ; all-active frames 215
+free 1500-4000Hz diffuse=False: J_truth=0.2762 rel_gap(mirror-truth)=1.101e-12 jackknife SE=3.1e-13 min/max over jack=-2.803e-13/1.525e-13
+free 1500-4000Hz diffuse=True: J_truth=0.2074 rel_gap(mirror-truth)=3.651e-02 jackknife SE=1.3e-02 min/max over jack=2.247e-02/4.071e-02
+   misfit drop from diffuse term: 0.249
+free 2000-5000Hz diffuse=False: J_truth=0.2503 rel_gap(mirror-truth)=-4.488e-13 jackknife SE=5.8e-13 min/max over jack=-3.736e-13/5.299e-13
+free 2000-5000Hz diffuse=True: J_truth=0.2095 rel_gap(mirror-truth)=2.463e-02 jackknife SE=7.3e-03 min/max over jack=1.621e-02/2.600e-02
+   misfit drop from diffuse term: 0.163
+rigid 1500-4000Hz diffuse=False: J_truth=0.2584 rel_gap(mirror-truth)=1.896e-02 jackknife SE=1.1e-02 min/max over jack=1.177e-02/2.820e-02
+rigid 1500-4000Hz diffuse=True: J_truth=0.1579 rel_gap(mirror-truth)=1.297e-01 jackknife SE=3.0e-02 min/max over jack=1.064e-01/1.437e-01
+   misfit drop from diffuse term: 0.389
+   model  daz  del_  rel_change
+0   free  -10     0    0.119095
+1   free   10     0   -0.111255
+2   free    0    -5   -0.002463
+3   free    0     5    0.007783
+4  rigid  -10     0    0.248890
+5  rigid   10     0   -0.240396
+6  rigid    0    -5   -0.004674
+7  rigid    0     5    0.028131
+          start        J    h0_end                                  az_el_end   err_vs_truth_deg
+0   truth-start  0.10414  0.038797  [[68.7, 0.5], [48.4, 3.2], [117.4, -4.6]]  [11.2, 7.6, 21.5]
+1  mirror-start  0.10414  0.038964  [[68.6, 0.5], [48.4, 3.2], [117.4, -4.6]]  [11.2, 7.6, 21.5]
+end-point separation (deg): see CSV

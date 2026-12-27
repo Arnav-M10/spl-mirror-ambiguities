@@ -1,0 +1,13 @@
+config,a_deg,lambda_min_E_qqT,CRB_blind_elev_deg
+"common elevation (a,a,a)",10.0,0.030153689607045803,3.05750327171278
+"common elevation (a,a,a)",3.0,0.002739052315863332,10.058519772024134
+"common elevation (a,a,a)",1.0,0.000304586490452135,30.14038924451852
+"common elevation (a,a,a)",0.3,2.7415317243934004e-05,100.45462859046371
+"tilted great circle (-a,0,a)",10.0,-7.358511969403189e-17,inf
+"tilted great circle (-a,0,a)",3.0,1.109989528573971e-16,inf
+"tilted great circle (-a,0,a)",1.0,-4.933346584888865e-27,inf
+"tilted great circle (-a,0,a)",0.3,-7.0723184844985075e-25,inf
+"non-coplanar (a,a,-a)",10.0,0.0031738265045359823,10.445346733626153
+"non-coplanar (a,a,-a)",3.0,0.0003028594451861785,33.698920092437426
+"non-coplanar (a,a,-a)",1.0,3.382462096766332e-05,93.76795718407479
+"non-coplanar (a,a,-a)",0.3,3.0459978986874248e-06,304.6086669053115

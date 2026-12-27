@@ -1,0 +1,79 @@
+# Ramamohan et al. (TSP 2023) exact-setting check; 2026-11-30 00:02
+array random_planar_M8: M=8, p_1=[0.0, 0.0], rank(P)=2
+array UCA_M6_r0.5: M=6, p_1=[0.0, 0.0], rank(P)=2
+array Lshape_M7_d0.5: M=7, p_1=[0.0, 0.0], rank(P)=2
+
+## Test 1: closed-form two-source mirror (APS), 500 trials per array, theta ~ U(0, pi) (paper range)
+  random_planar_M8: max rel|R'-R| = 3.40e-15; max rel element-space err = 2.36e-15; max |g'_1 - 1| = 0.0e+00; mirrored DOAs inside [0,pi]: 0/500; min DOA displacement = 2.69 deg
+  UCA_M6_r0.5: max rel|R'-R| = 2.17e-15; max rel element-space err = 2.51e-15; max |g'_1 - 1| = 0.0e+00; mirrored DOAs inside [0,pi]: 0/500; min DOA displacement = 7.28 deg
+  Lshape_M7_d0.5: max rel|R'-R| = 3.55e-15; max rel element-space err = 3.64e-15; max |g'_1 - 1| = 0.0e+00; mirrored DOAs inside [0,pi]: 0/500; min DOA displacement = 5.53 deg
+
+## Test 2: phase-difference argument (paper eqs. 7-9 with p_m in R^2): rho_2 - rho_1 = P (u_2 - u_1)
+  1000 random pairs: number of (u1,u2) solutions = [2]; max |alt u1 - (-u2)| = 7.7e-14  (the second solution is the antipodal swap)
+
+## Test 3: multistart blind fit, APS, N=2, DOA bounds [0,pi] (paper convention); 6 scenarios x 120 starts per array
+  random_planar_M8 scen 0: true DOA = [66.38, 167.26] deg; starts reaching truth (misfit<1e-8): 31/120; exact alternatives: 0/120; best alternative misfit = 3.63e-01 at [121.67, 41.74]
+  random_planar_M8 scen 1: true DOA = [18.03, 39.95] deg; starts reaching truth (misfit<1e-8): 50/120; exact alternatives: 0/120; best alternative misfit = 7.78e-02 at [166.02, 180.0]
+  random_planar_M8 scen 2: true DOA = [75.29, 85.08] deg; starts reaching truth (misfit<1e-8): 73/120; exact alternatives: 0/120; best alternative misfit = 1.73e-02 at [87.02, 0.0]
+  random_planar_M8 scen 3: true DOA = [114.21, 173.04] deg; starts reaching truth (misfit<1e-8): 42/120; exact alternatives: 0/120; best alternative misfit = 3.26e-01 at [160.79, 5.82]
+  random_planar_M8 scen 4: true DOA = [11.23, 57.05] deg; starts reaching truth (misfit<1e-8): 21/120; exact alternatives: 0/120; best alternative misfit = 3.57e-01 at [92.23, 42.53]
+  random_planar_M8 scen 5: true DOA = [54.14, 93.29] deg; starts reaching truth (misfit<1e-8): 67/120; exact alternatives: 0/120; best alternative misfit = 6.67e-02 at [5.13, 76.05]
+  UCA_M6_r0.5 scen 0: true DOA = [10.83, 143.41] deg; starts reaching truth (misfit<1e-8): 19/120; exact alternatives: 0/120; best alternative misfit = 9.92e-02 at [43.19, 0.0]
+  UCA_M6_r0.5 scen 1: true DOA = [67.34, 162.48] deg; starts reaching truth (misfit<1e-8): 27/120; exact alternatives: 43/120; best alternative misfit = 4.62e-16 at [154.0, 103.75]
+  UCA_M6_r0.5 scen 2: true DOA = [8.84, 156.17] deg; starts reaching truth (misfit<1e-8): 16/120; exact alternatives: 0/120; best alternative misfit = 1.00e-01 at [10.83, 180.0]
+  UCA_M6_r0.5 scen 3: true DOA = [58.96, 96.02] deg; starts reaching truth (misfit<1e-8): 75/120; exact alternatives: 0/120; best alternative misfit = 7.74e-02 at [0.0, 110.18]
+  UCA_M6_r0.5 scen 4: true DOA = [26.64, 122.72] deg; starts reaching truth (misfit<1e-8): 28/120; exact alternatives: 38/120; best alternative misfit = 6.57e-16 at [64.92, 8.27]
+  UCA_M6_r0.5 scen 5: true DOA = [87.93, 128.8] deg; starts reaching truth (misfit<1e-8): 63/120; exact alternatives: 19/120; best alternative misfit = 6.61e-16 at [179.61, 70.29]
+  Lshape_M7_d0.5 scen 0: true DOA = [48.02, 162.02] deg; starts reaching truth (misfit<1e-8): 15/120; exact alternatives: 29/120; best alternative misfit = 2.28e-16 at [57.94, 24.38]
+  Lshape_M7_d0.5 scen 1: true DOA = [125.6, 135.08] deg; starts reaching truth (misfit<1e-8): 32/120; exact alternatives: 22/120; best alternative misfit = 2.52e-16 at [156.54, 16.93]
+  Lshape_M7_d0.5 scen 2: true DOA = [36.1, 72.8] deg; starts reaching truth (misfit<1e-8): 26/120; exact alternatives: 11/120; best alternative misfit = 4.09e-16 at [53.83, 153.83]
+  Lshape_M7_d0.5 scen 3: true DOA = [54.2, 117.04] deg; starts reaching truth (misfit<1e-8): 26/120; exact alternatives: 28/120; best alternative misfit = 1.90e-16 at [65.93, 123.55]
+  Lshape_M7_d0.5 scen 4: true DOA = [42.49, 104.54] deg; starts reaching truth (misfit<1e-8): 25/120; exact alternatives: 32/120; best alternative misfit = 4.37e-16 at [74.36, 137.9]
+  Lshape_M7_d0.5 scen 5: true DOA = [27.43, 28.24] deg; starts reaching truth (misfit<1e-8): 41/120; exact alternatives: 30/120; best alternative misfit = 1.89e-16 at [5.01, 175.71]
+
+## Test 3: multistart blind fit, APS, N=2, DOA bounds [0,2pi) (full azimuth); 6 scenarios x 120 starts per array
+  random_planar_M8 scen 0: true DOA = [71.34, 128.05] deg; starts reaching truth (misfit<1e-8): 8/120; exact alternatives: 29/120; best alternative misfit = 8.38e-16 at [308.05, 251.34]
+  random_planar_M8 scen 1: true DOA = [9.75, 68.14] deg; starts reaching truth (misfit<1e-8): 5/120; exact alternatives: 17/120; best alternative misfit = 3.81e-16 at [189.75, 248.14]
+  random_planar_M8 scen 2: true DOA = [17.79, 146.26] deg; starts reaching truth (misfit<1e-8): 2/120; exact alternatives: 5/120; best alternative misfit = 6.39e-16 at [326.26, 197.79]
+  random_planar_M8 scen 3: true DOA = [94.36, 157.66] deg; starts reaching truth (misfit<1e-8): 17/120; exact alternatives: 15/120; best alternative misfit = 5.43e-16 at [274.36, 337.66]
+  random_planar_M8 scen 4: true DOA = [124.85, 154.53] deg; starts reaching truth (misfit<1e-8): 27/120; exact alternatives: 12/120; best alternative misfit = 4.42e-16 at [334.53, 304.85]
+  random_planar_M8 scen 5: true DOA = [58.64, 66.69] deg; starts reaching truth (misfit<1e-8): 16/120; exact alternatives: 25/120; best alternative misfit = 1.77e-16 at [246.69, 238.64]
+  UCA_M6_r0.5 scen 0: true DOA = [67.55, 86.75] deg; starts reaching truth (misfit<1e-8): 16/120; exact alternatives: 55/120; best alternative misfit = 3.18e-16 at [247.55, 266.75]
+  UCA_M6_r0.5 scen 1: true DOA = [31.37, 31.71] deg; starts reaching truth (misfit<1e-8): 1/120; exact alternatives: 1/120; best alternative misfit = 9.45e-09 at [211.37, 211.71]
+  UCA_M6_r0.5 scen 2: true DOA = [8.14, 56.4] deg; starts reaching truth (misfit<1e-8): 8/120; exact alternatives: 54/120; best alternative misfit = 2.82e-16 at [107.98, 221.83]
+  UCA_M6_r0.5 scen 3: true DOA = [62.44, 153.99] deg; starts reaching truth (misfit<1e-8): 6/120; exact alternatives: 47/120; best alternative misfit = 3.37e-16 at [346.34, 289.46]
+  UCA_M6_r0.5 scen 4: true DOA = [19.1, 157.56] deg; starts reaching truth (misfit<1e-8): 9/120; exact alternatives: 37/120; best alternative misfit = 3.37e-16 at [316.37, 31.28]
+  UCA_M6_r0.5 scen 5: true DOA = [43.26, 135.14] deg; starts reaching truth (misfit<1e-8): 9/120; exact alternatives: 56/120; best alternative misfit = 3.75e-16 at [195.04, 113.76]
+  Lshape_M7_d0.5 scen 0: true DOA = [19.07, 172.95] deg; starts reaching truth (misfit<1e-8): 3/120; exact alternatives: 43/120; best alternative misfit = 3.47e-16 at [294.04, 61.98]
+  Lshape_M7_d0.5 scen 1: true DOA = [19.23, 74.52] deg; starts reaching truth (misfit<1e-8): 2/120; exact alternatives: 50/120; best alternative misfit = 3.13e-16 at [296.0, 152.17]
+  Lshape_M7_d0.5 scen 2: true DOA = [23.91, 121.4] deg; starts reaching truth (misfit<1e-8): 5/120; exact alternatives: 34/120; best alternative misfit = 3.20e-16 at [149.57, 107.31]
+  Lshape_M7_d0.5 scen 3: true DOA = [75.8, 78.2] deg; starts reaching truth (misfit<1e-8): 17/120; exact alternatives: 48/120; best alternative misfit = 2.21e-16 at [274.26, 83.39]
+  Lshape_M7_d0.5 scen 4: true DOA = [8.77, 111.55] deg; starts reaching truth (misfit<1e-8): 11/120; exact alternatives: 62/120; best alternative misfit = 4.54e-16 at [66.16, 197.92]
+  Lshape_M7_d0.5 scen 5: true DOA = [128.19, 154.63] deg; starts reaching truth (misfit<1e-8): 9/120; exact alternatives: 25/120; best alternative misfit = 2.78e-16 at [17.08, 139.36]
+
+## Test 4: APS, N=3, full azimuth [0,2pi); 6 scenarios x 120 starts, random_planar_M8 and UCA_M6
+  random_planar_M8 scen 0: truth reached 6/120; exact alternatives 0/120; best alt misfit 3.01e-02
+  random_planar_M8 scen 1: truth reached 7/120; exact alternatives 0/120; best alt misfit 1.33e-01
+  random_planar_M8 scen 2: truth reached 15/120; exact alternatives 0/120; best alt misfit 1.97e-04
+  random_planar_M8 scen 3: truth reached 4/120; exact alternatives 0/120; best alt misfit 3.09e-01
+  random_planar_M8 scen 4: truth reached 12/120; exact alternatives 0/120; best alt misfit 2.93e-01
+  random_planar_M8 scen 5: truth reached 9/120; exact alternatives 0/120; best alt misfit 1.24e-01
+  UCA_M6_r0.5 scen 0: truth reached 6/120; exact alternatives 0/120; best alt misfit 2.24e-02
+  UCA_M6_r0.5 scen 1: truth reached 3/120; exact alternatives 0/120; best alt misfit 1.91e-02
+  UCA_M6_r0.5 scen 2: truth reached 8/120; exact alternatives 0/120; best alt misfit 2.28e-02
+  UCA_M6_r0.5 scen 3: truth reached 14/120; exact alternatives 0/120; best alt misfit 1.47e-02
+  UCA_M6_r0.5 scen 4: truth reached 3/120; exact alternatives 0/120; best alt misfit 4.33e-02
+  UCA_M6_r0.5 scen 5: truth reached 2/120; exact alternatives 0/120; best alt misfit 6.02e-02
+
+## Test 5: AVS (Q=3M, h=[1,cos,sin]), N=2, full azimuth; ramp mirror residual + multistart
+  random_planar_M8 scen 0: naive ramp-mirror rel misfit = 1.31e+00; multistart: truth 2/60, exact alternatives 0/60, best alt misfit 2.67e-01
+  random_planar_M8 scen 1: naive ramp-mirror rel misfit = 9.31e-01; multistart: truth 7/60, exact alternatives 0/60, best alt misfit 1.90e-01
+  random_planar_M8 scen 2: naive ramp-mirror rel misfit = 7.95e-01; multistart: truth 5/60, exact alternatives 0/60, best alt misfit 3.22e-01
+  random_planar_M8 scen 3: naive ramp-mirror rel misfit = 9.83e-01; multistart: truth 4/60, exact alternatives 0/60, best alt misfit 2.26e-01
+  UCA_M6_r0.5 scen 0: naive ramp-mirror rel misfit = 1.16e+00; multistart: truth 4/60, exact alternatives 0/60, best alt misfit 6.90e-02
+  UCA_M6_r0.5 scen 1: naive ramp-mirror rel misfit = 1.29e+00; multistart: truth 5/60, exact alternatives 0/60, best alt misfit 2.50e-01
+  UCA_M6_r0.5 scen 2: naive ramp-mirror rel misfit = 1.39e+00; multistart: truth 16/60, exact alternatives 0/60, best alt misfit 1.76e-01
+  UCA_M6_r0.5 scen 3: naive ramp-mirror rel misfit = 1.40e+00; multistart: truth 9/60, exact alternatives 0/60, best alt misfit 3.08e-01
+
+## Test 6 (outside paper model): 3-D array, 3 far-field APS sources, reflection q -> q - 2(n.q)n
+  300 trials, M=10 random 3-D array, p_1 = 0, g'_1 = g_1: max rel|R'-R| = 2.15e-15

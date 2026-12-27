@@ -1,0 +1,23 @@
+P1 span{1}   eta=0.00 equal   Jexact=7.878234e+02 Jclosed=7.878234e+02 ratio=1.000000
+P1 span{1}   eta=0.00 unequal Jexact=7.730251e+02 Jclosed=7.800872e+02 ratio=0.990947
+P1 span{1}   eta=0.02 equal   Jexact=7.552543e+02 Jclosed=7.552543e+02 ratio=1.000000
+P1 span{1}   eta=0.02 unequal Jexact=8.684037e+02 Jclosed=8.731518e+02 ratio=0.994562
+P1 span{1}   eta=0.10 equal   Jexact=6.325146e+02 Jclosed=6.325146e+02 ratio=1.000000
+P1 span{1}   eta=0.10 unequal Jexact=6.310206e+02 Jclosed=6.454199e+02 ratio=0.977690
+P1 span{w}   eta=0.00 equal   Jexact=-2.910383e-11 Jclosed=2.709404e-27 ratio=nan
+P1 span{w}   eta=0.00 unequal Jexact=0.000000e+00 Jclosed=2.127331e-27 ratio=nan
+P1 span{w}   eta=0.02 equal   Jexact=2.578808e-01 Jclosed=2.578808e-01 ratio=1.000000
+P1 span{w}   eta=0.02 unequal Jexact=2.112866e-01 Jclosed=2.292982e-01 ratio=0.921449
+P1 span{w}   eta=0.10 equal   Jexact=6.398078e+00 Jclosed=6.398078e+00 ratio=1.000000
+P1 span{w}   eta=0.10 unequal Jexact=5.363700e+00 Jclosed=5.382990e+00 ratio=0.996417
+P1 span{1,w} eta=0.00 equal   Jexact=8.003553e-11 Jclosed=1.602095e-27 ratio=nan
+P1 span{1,w} eta=0.00 unequal Jexact=1.455192e-11 Jclosed=1.549306e-27 ratio=nan
+P1 span{1,w} eta=0.02 equal   Jexact=2.166167e-03 Jclosed=2.166167e-03 ratio=1.000000
+P1 span{1,w} eta=0.02 unequal Jexact=2.218510e-03 Jclosed=2.240185e-03 ratio=0.990324
+P1 span{1,w} eta=0.10 equal   Jexact=4.562433e-02 Jclosed=4.562433e-02 ratio=1.000000
+P1 span{1,w} eta=0.10 unequal Jexact=4.323021e-02 Jclosed=4.493765e-02 ratio=0.962004
+P2 mirror az=[ -80. -150.] h0=0.819 max rel mismatch=2.45e-14 tau span=10.44 ms
+
+real	0m0.249s
+user	0m0.184s
+sys	0m0.060s

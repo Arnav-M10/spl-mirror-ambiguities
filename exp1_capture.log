@@ -1,0 +1,63 @@
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:106: RuntimeWarning: overflow encountered in exp
+  Pw = np.exp(logP); s2 = np.exp(logs2)
+spl_core.py:115: RuntimeWarning: invalid value encountered in multiply
+  C[f] = S + s2[f] * np.eye(M)
+spl_core.py:115: RuntimeWarning: invalid value encountered in multiply
+  C[f] = S + s2[f] * np.eye(M)
+spl_core.py:95: RuntimeWarning: overflow encountered in exp
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: invalid value encountered in multiply
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:114: RuntimeWarning: overflow encountered in multiply
+  S = (B * Pw[f]) @ B.conj().T
+spl_core.py:114: RuntimeWarning: invalid value encountered in multiply
+  S = (B * Pw[f]) @ B.conj().T
+spl_core.py:95: RuntimeWarning: overflow encountered in exp
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: invalid value encountered in multiply
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: overflow encountered in exp
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: invalid value encountered in multiply
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: overflow encountered in exp
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: invalid value encountered in multiply
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: overflow encountered in exp
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: invalid value encountered in multiply
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:114: RuntimeWarning: overflow encountered in multiply
+  S = (B * Pw[f]) @ B.conj().T
+spl_core.py:95: RuntimeWarning: overflow encountered in exp
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+spl_core.py:95: RuntimeWarning: invalid value encountered in multiply
+  return self.g0 * np.exp(alpha[:, None] + 1j * ph)
+wall sec 338.5 starts 9200

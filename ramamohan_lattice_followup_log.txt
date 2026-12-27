@@ -1,0 +1,23 @@
+# lattice-aliasing follow-up; 2026-11-30 00:07
+
+## (i)+(ii) N=2, 2000 random pairs theta ~ U(0,pi)^2: fraction with >=1 exact alternative having both DOAs in [0,pi]
+  Lshape_M7_d0.50: |G|min = 2.000; pairs with exact in-range alternative: 2000/2000; max rel|R'-R| over all in-range candidates = 3.5e-15; example truth [112.52, 161.5] -> alt [118.23, 15.94] (G=[-2.0, 0.0])
+  Lshape_M7_d0.40: |G|min = 2.500; pairs with exact in-range alternative: 1066/2000; max rel|R'-R| over all in-range candidates = 2.6e-15; example truth [40.0, 160.28] -> alt [94.06, 43.8] (G=[-2.5, 0.0])
+  Lshape_M7_d0.30: |G|min = 3.333; pairs with exact in-range alternative: 354/2000; max rel|R'-R| over all in-range candidates = 2.1e-15; example truth [31.52, 168.61] -> alt [127.92, 27.63] (G=[-3.333, 0.0])
+  Lshape_M7_d0.26: |G|min = 3.846; pairs with exact in-range alternative: 67/2000; max rel|R'-R| over all in-range candidates = 2.0e-15; example truth [2.57, 156.69] -> alt [178.89, 21.73] (G=[-3.846, 0.0])
+  Lshape_M7_d0.24: |G|min = inf; pairs with exact in-range alternative: 0/2000; max rel|R'-R| over all in-range candidates = 0.0e+00
+  hexUCA_M6_r0.50: |G|min = 2.309; pairs with exact in-range alternative: 959/2000; max rel|R'-R| over all in-range candidates = 3.4e-15; example truth [12.67, 102.44] -> alt [90.62, 37.05] (G=[-2.0, 1.155])
+  hexUCA_M6_r0.30: |G|min = 3.849; pairs with exact in-range alternative: 0/2000; max rel|R'-R| over all in-range candidates = 0.0e+00
+  hexUCA_M6_r0.25: |G|min = inf; pairs with exact in-range alternative: 0/2000; max rel|R'-R| over all in-range candidates = 0.0e+00
+
+## (iii) N=3, Lshape d=0.5 and hexUCA r=0.5, 2000 random triples in [0,pi]: exact aliased alternatives (tol 1e-9 on |u'|=1)
+  Lshape_M7_d0.50: triples with an exact aliased alternative (any azimuth): 0/2000
+  hexUCA_M6_r0.50: triples with an exact aliased alternative (any azimuth): 0/2000
+
+## (iv) control: NON-lattice UCA, M=8, r=0.5 lambda; N=2; multistart, DOA bounds [0,pi]; 6 scenarios x 120 starts
+  UCA_M8_r0.5 scen 0: truth [80.25, 123.94]: reached 81/120; exact alternatives 0/120; best alt misfit 2.13e-01
+  UCA_M8_r0.5 scen 1: truth [51.3, 90.83]: reached 71/120; exact alternatives 0/120; best alt misfit 2.45e-01
+  UCA_M8_r0.5 scen 2: truth [85.6, 98.01]: reached 94/120; exact alternatives 0/120; best alt misfit 4.34e-02
+  UCA_M8_r0.5 scen 3: truth [12.16, 79.52]: reached 33/120; exact alternatives 0/120; best alt misfit 3.14e-01
+  UCA_M8_r0.5 scen 4: truth [40.85, 149.22]: reached 40/120; exact alternatives 0/120; best alt misfit 3.34e-01
+  UCA_M8_r0.5 scen 5: truth [24.73, 41.78]: reached 55/120; exact alternatives 0/120; best alt misfit 6.81e-02

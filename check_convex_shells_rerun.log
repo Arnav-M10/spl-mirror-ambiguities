@@ -1,0 +1,15 @@
+circle {'min_curv': np.float64(0.999999884199538), 'counts': {1: 300}, 'max_mismatch': np.float64(2.1590806084679014e-15), 'min_third_point_residual': np.float64(0.0026115425270294423)}
+ellipse_rot {'min_curv': np.float64(0.12959995053261317), 'counts': {1: 300}, 'max_mismatch': np.float64(2.032433140424642e-15), 'min_third_point_residual': np.float64(7.030294116239233e-05)}
+superellipse4 {'min_curv': np.float64(-1.5853298096502044e-07), 'counts': {1: 300}, 'max_mismatch': np.float64(2.4550211610765234e-15), 'min_third_point_residual': np.float64(1.2519318304260452e-06)}
+cubic_aniso {'min_curv': np.float64(0.14249997852432927), 'counts': {1: 300}, 'max_mismatch': np.float64(2.33127275400167e-15), 'min_third_point_residual': np.float64(0.0010605484118608732)}
+non_symm_3fold {'min_curv': np.float64(0.37599992725195985), 'counts': {1: 300}, 'max_mismatch': np.float64(2.2162368153502654e-15), 'min_third_point_residual': np.float64(0.00044539482213346027)}
+uniform_flow {'min_curv': np.float64(0.4385375639766562), 'counts': {1: 300}, 'max_mismatch': np.float64(3.1792831650861196e-15), 'min_third_point_residual': np.float64(0.00017081268723340148)}
+P=3 2-D: min over pair-mirror of |f(q3+delta)| reported above (should be >0 for all)
+3-D ellipsoid max shell residual of mirror 2.3314683517128287e-15 max cov mismatch 1.2270753932084326e-15
+3-D flow max shell residual of mirror 2.220446049250313e-15 max cov mismatch 1.7123791701361828e-15
+flow: origin-plane triples with exact nonzero mirror 299 /300; min |delta|/k 0.006041439109749916
+known-waveform element-space mismatch 6.26824804281366e-16  mirror |u|-1: 2.220446049250313e-16
+
+real	0m15.140s
+user	0m11.657s
+sys	0m3.199s

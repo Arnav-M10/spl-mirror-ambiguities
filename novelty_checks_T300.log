@@ -1,0 +1,9 @@
+P2 alias prob (azimuths in [0,pi]) L 0.5 1.0
+P2 alias prob (azimuths in [0,pi]) L 0.26 0.0388
+P2 alias prob (azimuths in [0,pi]) L 0.24 0.0
+P2 alias prob (azimuths in [0,pi]) hex 0.5 0.4576
+P2 alias prob (azimuths in [0,pi]) hex 0.3 0.0
+P2 speed alias: min k'/k = 1.532 (bound pi/(Delta k)-1 = 1.500)
+P1 I_tau per snapshot = 2524.30
+P1 N=10000 RMSE(common elevation)/(2 pi N I)^(-1/4) = 1.054; mean Z'=0.443 (theory 0.399); P(Z'<0.05)=0.480 (theory 0.520)
+P1 N=100000 RMSE(common elevation)/(2 pi N I)^(-1/4) = 1.007; mean Z'=0.405 (theory 0.399); P(Z'<0.05)=0.553 (theory 0.520)

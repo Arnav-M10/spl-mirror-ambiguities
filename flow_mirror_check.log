@@ -1,0 +1,4 @@
+general flow, random triples: nonzero mirrors 200/200, max residual 1.54e-15
+horizontal arrivals, vertical flow m=(0,0,0.2): nonzero mirrors 200/200, max residual 3.33e-16
+horizontal arrivals, horizontal flow m=(0.2,0.1,0): nonzero mirrors 0/200, max residual 1.34e-15
+horizontal arrivals, no flow: nonzero mirrors 0/200, max residual 1.11e-16
