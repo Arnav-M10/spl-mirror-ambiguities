@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the Letter below."
+title: "Code for: Exact Mirror Ambiguities in Blind Gain-Phase Array Calibration"
+authors:
+  - family-names: Mittal
+    given-names: Arnav
+    affiliation: University of North Texas
+    orcid: "https://orcid.org/0009-0004-5500-1155"
+repository-code: "https://github.com/Arnav-M10/spl-mirror-ambiguities"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Exact Mirror Ambiguities in Blind Gain-Phase Array Calibration"
+  authors:
+    - family-names: Mittal
+      given-names: Arnav
+  journal: "IEEE Signal Processing Letters"
+  year: 2026
+  notes: "Submitted"
